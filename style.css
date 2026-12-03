@@ -7,17 +7,163 @@
 }
 
 body {
+    font-family: Arial, Helvetica, sans-serif;
     background-color: #141414;
     color: white;
-    font-family: Arial, Helvetica, sans-serif;
 }
 
 /* Cabeçalho */
 .cabeçalho {
-    background-color: #1f1f1f;
+    background-color: #1c1c1c;
     display: flex;
     align-items: center;
+    justify-content: space-between;
+    padding: 20px 50px;
+    border-bottom: 3px solid #e50914;
+}
+
+h1.cabeçalho {
+    color: #e50914;
+    font-size: 35px;
+    letter-spacing: 2px;
+}
+
+.imagem-logo {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Área dos filmes */
+.filmes {
+    display: flex;
     justify-content: center;
-    gap: 20px;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 50px 30px;
+}
+
+/* Cards dos filmes */
+.filme-1,
+.filme-2,
+.filme-3 {
+    background-color: #242424;
+    width: 300px;
     padding: 20px;
-    border-bottom:
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Efeito ao passar o mouse */
+.filme-1:hover,
+.filme-2:hover,
+.filme-3:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(229, 9, 20, 0.4);
+}
+
+/* Títulos */
+.titulo-filme-1,
+.titulo-filme-2,
+.titulo-filme-3 {
+    color: #e50914;
+    font-size: 22px;
+    text-transform: capitalize;
+    margin-bottom: 20px;
+}
+
+/* Imagens dos filmes */
+.imagem-filme-1,
+.imagem-filme-2,
+.imagem-filme-3 {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* Resumos */
+.resumo-filme-1,
+.resumo-filme-2,
+.resumo-filme-3 {
+    color: #dddddd;
+    font-size: 14px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* Rodapé */
+.rodape {
+    background-color: #1c1c1c;
+    border-top: 3px solid #e50914;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.rodape p {
+    width: 100%;
+    text-align: center;
+    color: #aaaaaa;
+    font-size: 14px;
+}
+
+/* Links das plataformas */
+.rodape a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.rodape a:hover {
+    color: #e50914;
+}
+
+/* Logos das plataformas */
+.logo-netflix,
+.logo-hbomax,
+.logo-primevideo {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+/* Responsividade para celulares */
+@media (max-width: 600px) {
+    .cabeçalho {
+        padding: 15px 20px;
+    }
+
+    h1.cabeçalho {
+        font-size: 28px;
+    }
+
+    .filmes {
+        padding: 30px 15px;
+    }
+
+    .filme-1,
+    .filme-2,
+    .filme-3 {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .rodape {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
